@@ -8,7 +8,7 @@ An agent that only sees the tool list can call a tool. It does not know when to 
 |---|---|
 | [`meshnote`](skills/meshnote/SKILL.md) | The basics: pick a project, find and read pages, write safely, undo a change, run the built-in workflows, connect, fix errors. |
 | [`meshnote-memory`](skills/meshnote-memory/SKILL.md) | Use Meshnote as long-term memory: look things up before answering, save decisions and facts as you talk. |
-| [`meshnote-connectors`](skills/meshnote-connectors/SKILL.md) | Use the services you connected to Meshnote (Linear, Notion, Stripe and more): find a tool, run it, ask before open-ended changes. |
+| [`meshnote-connectors`](skills/meshnote-connectors/SKILL.md) | Use the services you connected to Meshnote (Linear, Notion, Stripe and more): find a tool, run it, ask before open-ended changes, keep useful answers in the wiki. |
 | [`meshnote-sources`](skills/meshnote-sources/SKILL.md) | Add links and documents, and turn them into linked pages that point back to the source. |
 
 ## Install
@@ -56,9 +56,13 @@ Do this one if you want memory. Skills load only when the agent thinks they matc
 
 > Look at our Linear issues through Meshnote and tell me which ones are stale. Don't change anything.
 
+> How many signups did we have this week? Check PageDuel through Meshnote.
+
+The agent may save such an answer to your wiki on its own, and tells you where. It should not save long lists of people or private messages unless you ask.
+
 ## What the agent should ask first
 
-Deleting a page or source, creating a project, and any change in a connected service that you did not name exactly. These are instructions, not a lock. For a hard limit, connect read-only or set a connector to Read.
+Deleting a page or source, creating a project, any change in a connected service that you did not name exactly, and saving a service's answer into a project other people can see. These are instructions, not a lock. For a hard limit, connect read-only or set a connector to Read.
 
 ## Links
 

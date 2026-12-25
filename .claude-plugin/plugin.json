@@ -1,6 +1,6 @@
 {
   "name": "meshnote",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Use Meshnote as long-term memory for your AI agent, and reach your connected services through it. Four skills and the Meshnote MCP server. Needs a Meshnote account.",
   "author": {
     "name": "Meshnote",
