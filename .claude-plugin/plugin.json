@@ -1,0 +1,21 @@
+{
+  "name": "meshnote",
+  "version": "1.0.0",
+  "description": "Use Meshnote as long-term memory for your AI agent, and reach your connected services through it. Four skills and the Meshnote MCP server. Needs a Meshnote account.",
+  "author": {
+    "name": "Meshnote",
+    "email": "hi@meshnote.io",
+    "url": "https://meshnote.io"
+  },
+  "homepage": "https://meshnote.io",
+  "repository": "https://github.com/nichovski/meshnote-skills",
+  "license": "MIT-0",
+  "keywords": [
+    "memory",
+    "wiki",
+    "knowledge-base",
+    "connectors",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://meshnote.io/privacy"
+}

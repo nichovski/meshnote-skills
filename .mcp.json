@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "meshnote": {
+      "type": "http",
+      "url": "https://meshnote.io/mcp"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "meshnote-skills",
+  "description": "Agent skills for Meshnote, a wiki your AI tools read and keep up to date.",
+  "owner": {
+    "name": "Meshnote",
+    "email": "hi@meshnote.io"
+  },
+  "plugins": [
+    {
+      "name": "meshnote",
+      "source": "./",
+      "description": "Use Meshnote as long-term memory for your AI agent, and reach your connected services through it. Four skills and the Meshnote MCP server."
+    }
+  ]
+}
